@@ -1,0 +1,10 @@
+Honda       CRV       25000
+Toyota      RAV4      26000
+Kia         Sportage  27000
+Hyundai     Tucson    26500
+Mazda       CX-5      30000
+Nissan      Rogue     29000
+Subaru      Foster    29500
+Volkswagen  Tiguan    31000
+Audi        Q3        40000
+BMW         X1        38000
